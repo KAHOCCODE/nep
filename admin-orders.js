@@ -45,7 +45,7 @@ function shiftDay(key, days) {
 
 function shortDay(key) {
   const [year, month, day] = key.split('-');
-  return day + '/nep/' + month + '/nep/' + year;
+  return day + '/' + month + '/' + year;
 }
 
 function statePill(code, label = statuses[code] || code) {
