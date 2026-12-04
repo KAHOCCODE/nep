@@ -9,6 +9,7 @@
     for(const src of sources) await new Promise((resolve,reject)=>{
       const script=document.createElement('script');script.onload=resolve;script.onerror=reject;script.src=src;document.body.append(script);
     });
+    document.dispatchEvent(new Event('nep:pages-ready'));
   } catch {
     const p=document.createElement('p');p.setAttribute('role','alert');p.textContent='Trình duyệt chưa mở được bản demo. Hãy mở lại liên kết bằng trình duyệt thông thường và cho phép dữ liệu trang web.';document.body.prepend(p);
   }

@@ -547,5 +547,4 @@ function loadAdmin() {
     if (!/đăng nhập|unauthorized|authentication/i.test(err.message)) $('login-error').textContent = err.message;
   });
 }
-if (document.readyState !== 'loading') loadAdmin();
-else document.addEventListener('DOMContentLoaded', loadAdmin, {once: true});
+document.addEventListener('nep:pages-ready',loadAdmin,{once:true});
