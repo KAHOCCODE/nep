@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9f8f2">
+  <meta name="description" content="Khám phá đồ dùng cho nhà, góc làm việc và những ngày xuống phố tại Nếp.">
+  <title>Nếp · Cửa hàng đời sống</title>
+  <link rel="stylesheet" href="/nep/shop.css">
+  <link rel="stylesheet" href="/nep/compare.css">
+  <link rel="stylesheet" href="/nep/chat.css">
+  
+  
+  
+  
+</head>
+<body>
+  <a href="#catalog" class="skip">Đến danh mục sản phẩm</a>
+  <aside id="campaign-bar" class="campaign-bar" aria-label="Chương trình của cửa hàng" hidden>
+    <div class="wrap"><div id="campaign-messages"></div><button type="button" id="campaign-motion" hidden></button></div>
+  </aside>
+  <div id="campaign-snow" aria-hidden="true" hidden></div>
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span id="ship-note">Cửa hàng trực tuyến</span>
+      <button type="button" data-action="track"><i data-icon="box"></i>Tra cứu đơn hàng</button>
+    </div>
+  </div>
+  <header class="mast wrap">
+    <a class="brand" href="/nep/" aria-label="Trang chủ"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><strong id="brand-name">Nếp</strong></a>
+    <nav class="mast-links" aria-label="Khám phá cửa hàng">
+      <button data-action="categories">Danh mục<i data-icon="down"></i></button>
+      <button data-action="intents">Chọn theo nhu cầu<i data-icon="down"></i></button>
+    </nav>
+    <form id="search-form" class="search" role="search">
+      <i data-icon="search"></i><input id="query" type="search" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm">
+      <button type="submit" aria-label="Tìm kiếm"><i data-icon="enter"></i></button>
+    </form>
+    <div class="header-actions">
+      <button class="plain saved" data-action="favorites" aria-label="Sản phẩm yêu thích" title="Sản phẩm yêu thích"><i data-icon="heart"></i></button>
+      <button class="cartbtn" data-action="cart"><i data-icon="bag"></i><span>Giỏ hàng</span><b id="cart-count">0</b></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art">
+        <div class="scene-frame">
+          <img src="/nep/images/hero.webp" alt="Góc bàn dưới nắng với cốc gốm và túi vải canvas bên chiếc ghế gỗ" fetchpriority="high">
+          <div id="scene-pins"></div>
+        </div>
+      </div>
+      <div class="hero-inner wrap"><div class="hero-copy">
+        <span class="eyebrow" id="hero-eyebrow">BỘ SƯU TẬP NHÀ &amp; PHỐ</span>
+        <h1 id="hero-title">Cốc gốm<br><em>và túi vải</em></h1>
+        <p>Chọn cốc men ngà để uống cà phê hoặc túi canvas để đựng sách và đồ cá nhân.</p>
+        <a href="#catalog" class="hero-button">Xem sản phẩm<i data-icon="down"></i></a>
+      </div></div>
+      <p id="scene-note" class="scene-note" hidden><span aria-hidden="true">+</span> Chạm dấu cộng để xem sản phẩm</p>
+    </section>
+    <section class="catalog wrap" id="catalog" tabindex="-1" aria-labelledby="catalog-title">
+      <div class="cat-head">
+        <div class="cat-title"><h2 id="catalog-title">Sản phẩm</h2><span id="catalog-count"></span></div>
+        <div class="tools">
+          <button class="control compare-control" data-compare-open><i data-icon="compare"></i>So sánh</button>
+          <button class="control" data-action="filter"><i data-icon="sliders"></i>Bộ lọc<span id="filter-count"></span></button>
+          <label class="sort"><select id="sort" aria-label="Sắp xếp sản phẩm"><option value="default">Nổi bật</option><option value="low">Giá tăng dần</option><option value="high">Giá giảm dần</option><option value="name">Tên A–Z</option></select><i data-icon="down"></i></label>
+        </div>
+      </div>
+      <div class="catalog-nav"><div id="chips" class="chips" aria-label="Ngành hàng"></div><button class="intent-mobile" data-action="intents">Theo nhu cầu<i data-icon="down"></i></button></div>
+      <div id="summary" role="status"></div>
+      <div id="products" class="grid"><p>Đang tải sản phẩm…</p></div>
+    </section>
+  </main>
+  <footer><div class="wrap foot">
+    <div><a class="brand" href="/nep/"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><strong id="foot-brand">Nếp</strong></a><p id="shop-contact">Cửa hàng trực tuyến</p></div>
+    <div><button data-action="faq">Chính sách cửa hàng</button><button data-action="track">Tra cứu đơn hàng</button><a href="/nep/nguon-anh.html">Nguồn ảnh</a><a href="/nep/admin.html">Quản trị cửa hàng</a></div>
+  </div></footer>
+  <button class="assistant-launch" data-action="chat"><i data-icon="spark"></i><span>Trợ lý mua sắm</span></button>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="modal-head"><h2 id="dialog-title"></h2><button class="plain close" data-action="close" aria-label="Đóng"><i data-icon="x"></i></button></div><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status"></div>
+<script src="./boot.js" data-scripts="[&quot;/nep/storefront-extras.js&quot;, &quot;/nep/gallery.js&quot;, &quot;/nep/shop.js&quot;, &quot;/nep/compare.js&quot;]"></script></body>
+</html>

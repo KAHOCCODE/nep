@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#193f33"><title>Quản trị cửa hàng · Nếp Market</title>
+<link rel="stylesheet" href="/nep/admin.css"><link rel="stylesheet" href="/nep/admin-orders.css">
+<link rel="stylesheet" href="/nep/admin-appearance.css">
+</head>
+<body>
+<section id="loading-admin" class="login-frame" aria-live="polite"><p>Đang mở trang quản trị…</p></section>
+<section id="login" class="login-frame" hidden>
+  <div class="login-card">
+    <a class="brand" href="/nep/"><span class="brand-mark">n</span>Nếp Market</a>
+    <h1>Quản trị cửa hàng</h1>
+    <form id="login-form">
+      <label>Mật khẩu đăng nhập<input name="password" autocomplete="current-password" type="password" required autofocus></label>
+      <p id="login-error" class="error" role="alert"></p>
+      <button class="primary" type="submit">Đăng nhập</button>
+    </form>
+    <a class="back" href="/nep/">Trở về cửa hàng</a>
+  </div>
+</section>
+<div id="shell" class="shell" hidden>
+  <aside><a class="brand" href="/nep/"><span class="brand-mark">n</span>Nếp Market</a>
+    <div class="nav-title">QUẢN TRỊ</div><nav id="navigation" aria-label="Quản trị cửa hàng"></nav>
+    <div class="sidebar-foot"><a href="/nep/" class="aside-action">Xem cửa hàng</a><button id="signout" class="aside-action" type="button">Đăng xuất</button></div>
+  </aside>
+  <main><div class="context"><span class="context-mark"></span> <span id="role-name"></span></div>
+    <p id="demo-context" class="demo-context" hidden>Quản trị thử · Thay đổi chỉ lưu trên trình duyệt của bạn</p>
+    <div class="page-head"><div><h1 id="heading"></h1><p id="description" class="muted"></p></div><div id="actions"></div></div>
+    <p id="page-error" class="error" role="alert"></p><section id="content" aria-live="polite"></section>
+  </main>
+</div>
+<dialog id="editor"><div class="dialog-header"><h2 id="dialog-title"></h2><button type="button" data-close aria-label="Đóng" class="icon-btn">×</button></div><div id="dialog-content"></div></dialog>
+<div id="notice" class="toast" role="status" hidden></div>
+
+
+<script src="./boot.js" data-scripts="[&quot;/nep/admin-orders.js&quot;, &quot;/nep/admin.js&quot;, &quot;/nep/admin-import.js&quot;, &quot;/nep/admin-appearance.js&quot;, &quot;/nep/admin-media.js&quot;]"></script></body></html>

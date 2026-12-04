@@ -1,0 +1,23 @@
+#dialog:has(.compare-view) { width:min(680px,calc(100vw - 28px)); }
+.compare-pair { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap:14px; }
+.compare-column { min-width:0; display:flex; flex-direction:column; gap:8px; }
+.compare-column label { display:grid; gap:5px; }
+.compare-column label span { color:var(--muted); font-size:.85rem; }
+.compare-column select { width:100%; min-width:0; color:inherit; background:var(--paper,#fff); border:1px solid var(--line); padding:9px 25px 9px 9px; border-radius:6px; font:inherit; font-size:.9rem; }
+.compare-column strong { line-height:1.35; }
+.compare-photo { display:grid; place-items:center; height:120px; border:1px solid var(--line); border-radius:8px; background:#fff; overflow:hidden; }
+.compare-photo img { width:100%; height:115px; object-fit:contain; }
+.compare-price { color:var(--muted); font-variant-numeric:tabular-nums; }
+.compare-note { margin:18px 0; padding:12px 14px; background:var(--sage,#eff2e9); border-radius:5px; }
+.compare-toggle { display:flex; gap:6px; align-items:center; }
+.compare-toggle input { accent-color:var(--olive,#284132); }
+.compare-view table { table-layout:fixed; width:100%; margin-top:12px; border-collapse:collapse; font-size:.91rem; }
+.compare-view th,.compare-view td { text-align:left; vertical-align:top; padding:9px 5px; border-top:1px solid var(--line); overflow-wrap:anywhere; }
+.compare-view th { font-weight:600; }
+.compare-view th:first-child,.compare-view td:first-child { width:25%; }
+.compare-sr { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+@media (max-width:480px) { .compare-pair {gap:9px;} .compare-photo {height:95px;} .compare-photo img {height:90px;} }
+.compare-kind {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 15px;font-weight:600}
+.compare-kind select {max-width:100%;min-height:38px;padding:6px 12px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink);font:inherit;font-weight:400}
+.compare-view table {line-height:1.45}
+@media(max-width:450px){.compare-column select {font-size:1rem}.compare-view table {font-size:.83rem}.compare-kind {font-size:.9rem}}

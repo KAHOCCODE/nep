@@ -1,0 +1,5 @@
+.csv-body {display:grid;gap:14px;padding:20px;max-width:700px}
+.csv-downloads {display:flex;gap:8px;flex-wrap:wrap}
+.csv-body [data-result] {max-height:30vh;overflow:auto;overscroll-behavior:contain}
+.csv-body ul {padding-left:1.25rem;margin:0}
+.csv-body [data-message]:empty,.csv-body [data-result]:empty {display:none}
