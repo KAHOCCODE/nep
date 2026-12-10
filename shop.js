@@ -617,9 +617,6 @@ async function load() {
   }
   const t = Number(data.settings.freeShippingThreshold);
   $('#ship-note').textContent = t > 0 ? 'Miễn phí giao hàng cho đơn từ ' + fmt(t) : 'Miễn phí giao hàng cho mọi đơn hàng';
-  if (data.settings.demoMode) {
-    $('#ship-note').textContent = 'Bản demo CV · Đơn hàng lưu trên trình duyệt của bạn';
-  }
   renderScene();
   render();
 }
