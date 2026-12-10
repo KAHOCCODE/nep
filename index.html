@@ -14,16 +14,6 @@
   
   
   <style>
-    .portfolio {padding-block:clamp(2rem,5vw,4rem);border-top:1px solid var(--line)}
-    .portfolio h2 {margin:0 0 1rem;font-size:clamp(1.6rem,3vw,2.3rem)}
-    .portfolio p {margin:.5rem 0}
-    .portfolio a {color:var(--copper);text-decoration:underline;text-underline-offset:.18em}
-    .portfolio-groups {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-block:1.25rem}
-    .portfolio-group {padding:1.15rem;border:1px solid var(--line);border-radius:.75rem}
-    .portfolio-group h3 {margin:0 0 .75rem;font-size:1rem;color:var(--olive)}
-    .portfolio-group ul {list-style:none;padding:0;margin:0}
-    .portfolio-group li + li {border-top:1px solid var(--line);margin-top:.8rem;padding-top:.8rem}
-    .portfolio-links {display:flex;flex-wrap:wrap;gap:.35rem .9rem}
   </style>
 </head>
 <body>
@@ -82,52 +72,10 @@
       <div id="summary" role="status"></div>
       <div id="products" class="grid"><p>Đang tải sản phẩm…</p></div>
     </section>
-    <section class="portfolio wrap" id="du-an" aria-labelledby="portfolio-title">
-      <h2 id="portfolio-title">Dự án của Đỗ Hoàng Ka</h2>
-      <div class="portfolio-groups">
-        <div class="portfolio-group">
-          <h3>Dự án cá nhân</h3>
-          <ul>
-            <li>
-              <strong>HuyenAnhStudio</strong>
-              <p class="portfolio-links"><a href="https://github.com/KAHOCCODE/HuyenAnhStudio">GitHub</a><a href="https://github.com/KAHOCCODE/HuyenAnhStudio/blob/main/Giao-dien.png">Xem ảnh giao diện</a></p>
-            </li>
-            <li>
-              <strong>Download-Novel</strong>
-              <p class="portfolio-links"><a href="https://github.com/KAHOCCODE/Download-Novel">GitHub</a><a href="https://github.com/KAHOCCODE/Download-Novel/blob/main/GIAO_DIEN.png">Xem ảnh giao diện</a></p>
-            </li>
-          </ul>
-        </div>
-        <div class="portfolio-group">
-          <h3>Dự án nhóm ở đại học</h3>
-          <ul>
-            <li>
-              <strong>Đặt vé xem phim</strong>
-              <details><summary>Hướng dẫn dùng thử</summary><p>Đây là bản thử chức năng đặt vé. Chọn phim và suất chiếu, chọn ghế rồi xác nhận. Mở “Vé của tôi” để xem hoặc hủy vé. Vé chỉ lưu trong trình duyệt và không có giá trị tại rạp.</p><a href="https://kahoccode.github.io/CinemaBookingSystem/">Vào lịch chiếu</a></details>
-              <p class="portfolio-links"><a href="https://github.com/KAHOCCODE/CinemaBookingSystem">Mã nguồn ứng dụng gốc</a></p>
-            </li>
-            <li>
-              <strong>Quản lý nhân sự</strong>
-              <details><summary>Hướng dẫn dùng thử</summary><p>Đây là bản thử chức năng với hồ sơ mẫu. Chọn vai nhân viên để gửi đơn nghỉ phép, sau đó chuyển sang vai quản lý để duyệt đơn. Thao tác được lưu trong trình duyệt của bạn.</p><a href="https://kahoccode.github.io/HRManagementSystem/demo/">Thử gửi và duyệt đơn</a></details>
-              <p class="portfolio-links"><a href="https://kahoccode.github.io/HRManagementSystem/#screens">Giao diện ứng dụng gốc</a><a href="https://github.com/KAHOCCODE/HRManagementSystem">Mã nguồn</a></p>
-            </li>
-          </ul>
-        </div>
-        <div class="portfolio-group">
-          <h3>Cửa hàng trực tuyến</h3>
-          <ul>
-            <li>
-              <strong>Nếp Market</strong>
-              <details><summary>Hướng dẫn dùng thử</summary><p>Chọn một sản phẩm, thêm vào giỏ rồi đặt đơn thử. Hãy dùng thông tin mẫu. Cửa hàng không thu tiền hay giao hàng.</p><a href="#catalog">Vào cửa hàng</a></details>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
   </main>
   <footer><div class="wrap foot">
     <div><a class="brand" href="/nep/"><span class="brand-mark" aria-hidden="true"><b></b><b></b><b></b></span><strong id="foot-brand">Nếp</strong></a><p id="shop-contact">Cửa hàng trực tuyến</p></div>
-    <div><button data-action="faq">Chính sách cửa hàng</button><button data-action="track">Tra cứu đơn hàng</button><a href="#du-an">Dự án</a><a href="/nep/nguon-anh.html">Nguồn ảnh</a><a href="/nep/admin.html">Quản trị cửa hàng</a></div>
+    <div><button data-action="faq">Chính sách cửa hàng</button><button data-action="track">Tra cứu đơn hàng</button><a href="/nep/nguon-anh.html">Nguồn ảnh</a><a href="/nep/admin.html">Quản trị cửa hàng</a></div>
   </div></footer>
   <button class="assistant-launch" data-action="chat"><i data-icon="spark"></i><span>Trợ lý mua sắm</span></button>
   <dialog id="dialog" aria-labelledby="dialog-title"><div class="modal-head"><h2 id="dialog-title"></h2><button class="plain close" data-action="close" aria-label="Đóng"><i data-icon="x"></i></button></div><div id="dialog-body"></div></dialog>
